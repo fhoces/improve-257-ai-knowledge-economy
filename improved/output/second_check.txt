@@ -1,0 +1,9 @@
+[pass] every case is solved: 0 not solved
+[pass] all cases are met: autonomous AI, R1 96, autonomous AI, R2 34, autonomous AI, R3 14, non-autonomous AI, Type 1a 86, non-autonomous AI, Type 2a 22, non-autonomous AI, not used 36
+[pass] no firm can make a profit in any of them: largest profit 2.8e-16
+[pass] output equals labor income plus compute income: largest gap 3.5e-14
+[pass] the functions that choose the autonomous case equal the closed forms on appendix page 30: largest gap 1.6e-15
+[pass] R3 equals Lemma 4.1 with one sign changed in the upper cutoff: largest gap 1.6e-15
+[pass] AI 0.425: output is higher with autonomous AI for every amount of compute the equilibrium allows: smallest gap 0.5072, at compute 1.0419
+[pass] AI 0.85: output is higher with autonomous AI for every amount of compute the equilibrium allows: smallest gap 0.5122, at compute 0.7878
+Checks failed: 0 of 8.

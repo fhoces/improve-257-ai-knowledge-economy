@@ -1,0 +1,8 @@
+id	choice	value	source or reason	changes the main comparison?	status
+C1	Match rule	printed values round to print, and items 1 to 4 of Proposition 6 hold in both panels	written before the first run by the census project	it decides matched or not	fixed before the first run
+C2	Amount of compute, not printed	mu = 3 for both AI knowledge values	above the bound of footnote 14 (2.17 at 0.425 and 2.24 at 0.85); wages do not depend on it; a range is reported	no: the sign holds for every amount the equilibrium allows (output/second_check.txt)	our choice
+C3	Wage of workers helped by autonomous AI	zAI(1 - 1/n(z)), the paper's Proposition 2	the appendix's Lemma 4.1 prints another formula, which breaks the paper's zero-profit condition	no: it sets T9, and the census project's plan already used the paper's formula	our choice
+C4	Solution method	bracketing root search for the cutoffs, adaptive quadrature for solver wages	the paper names no numerical method	no	default
+C5	Knowledge grid for the tables and figures	1,001 points from 0 to 1	resolution of the drawings	no	default
+C6	Version	arXiv version 12, with the Online Appendix of 23 February 2025	the version scored	no	default
+C7	Reading of "maximizes labor income" (Proposition 6)	the equilibrium is the best allocation possible with non-autonomous AI	appendix, Lemma 2.7, page 21; added after the first run, when the first reading (highest across AI types) failed at 0.425	no: it is not one of items 1 to 4	our choice

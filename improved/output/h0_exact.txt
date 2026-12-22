@@ -1,0 +1,2 @@
+solutions with h and z inside (0,1): [{h: 3/4, z: 2/3}]
+[pass] h0 is exactly 3/4, as printed in the notes of Figure 3

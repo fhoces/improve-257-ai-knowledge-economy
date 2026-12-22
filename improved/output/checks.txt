@@ -1,0 +1,121 @@
+1. Printed values (match rule, part 1)
+[pass] T1 no AI, h = 1/2, wage at 1: printed 1.58, ours 1.577709
+[pass] T2 no AI, h = 1/2, wage at 0: printed 0.36, ours 0.357044
+[pass] T3 no AI, h = 0.8125, wage at 1: printed 1.23, ours 1.230769
+[pass] T4 no AI, h = 0.8125, wage at 0: printed 0.13, ours 0.126246
+[pass] T5 h0: printed 0.75, ours 0.750000
+[pass] T6 autonomous, AI 0.425, wage at 1: printed 2, ours 2.000000
+[pass] T7 autonomous, AI 0.425, wage at 0: printed 0.267, ours 0.266557
+[pass] T8 autonomous, AI 0.85, wage at 1: printed 2, ours 2.000000
+[pass] T9 autonomous, AI 0.85, wage at 0: printed 0.425, ours 0.425000
+[pass] T6 and T8 are exactly 2, T5 exactly 3/4
+[pass] T10a non-autonomous, AI 0.425, wage at 0 (label z_AI): printed 0.425, ours 0.425000
+[pass] T10b non-autonomous, AI 0.85, wage at 0 (label z_AI): printed 0.85, ours 0.850000
+
+2. Proposition 6 in both panels of Figure 9 (match rule, part 2)
+[pass] AI 0.425, AI is used (AI knowledge above the no-AI wage at 0): 0.425 against 0.3570
+[pass] AI 0.425, item 1: output higher with autonomous than non-autonomous AI: 2.0352 against 0.6958 (mu = 3)
+[pass] AI 0.425, item 2: non-autonomous AI creates losers: knowledge 0.767 to 1.000; largest loss 0.0543
+[pass] AI 0.425, item 3: near 0 the non-autonomous wage is the highest, strictly: up to knowledge 0.614; at 0: 0.4250 against 0.3570 (no AI) and 0.2666 (autonomous)
+[pass] AI 0.425, item 4: near 1 the autonomous wage is above the non-autonomous one, strictly: from knowledge 0.614; at 1: 2.0000 against 1.5563
+[pass] AI 0.425, labor income is higher with AI than without (page 25 for autonomous AI): autonomous 0.7602, non-autonomous 0.6958, no AI 0.6923
+[note] AI 0.425, labor income is LOWER with non-autonomous than with autonomous AI. The paper makes no claim on this comparison (README, reading of Proposition 6).
+[pass] AI 0.425, output: autonomous > non-autonomous > no AI
+[pass] AI 0.425, compute is above the bound of footnote 14: 3.0 against 2.1673
+       output gap, autonomous minus non-autonomous, by compute: mu=2.167: 0.9855, mu=3.000: 1.3394, mu=5.000: 2.1894, mu=10.000: 4.3144
+[pass] AI 0.425, page 29: people just below the AI's knowledge use a human's help: help from AI ends at 0.1008
+[pass] AI 0.85, AI is used (AI knowledge above the no-AI wage at 0): 0.85 against 0.3570
+[pass] AI 0.85, item 1: output higher with autonomous than non-autonomous AI: 3.2633 against 0.8707 (mu = 3)
+[pass] AI 0.85, item 2: non-autonomous AI creates losers: knowledge 0.798 to 1.000; largest loss 0.4675
+[pass] AI 0.85, item 3: near 0 the non-autonomous wage is the highest, strictly: up to knowledge 0.798; at 0: 0.8500 against 0.3570 (no AI) and 0.4250 (autonomous)
+[pass] AI 0.85, item 4: near 1 the autonomous wage is above the non-autonomous one, strictly: from knowledge 0.873; at 1: 2.0000 against 1.2386
+[pass] AI 0.85, labor income is higher with AI than without (page 25 for autonomous AI): autonomous 0.7133, non-autonomous 0.8707, no AI 0.6923
+[note] AI 0.85, labor income is higher with non-autonomous than with autonomous AI. The paper makes no claim on this comparison (README, reading of Proposition 6).
+[pass] AI 0.85, output: autonomous > non-autonomous > no AI
+[pass] AI 0.85, compute is above the bound of footnote 14: 3.0 against 2.2444
+       output gap, autonomous minus non-autonomous, by compute: mu=2.244: 1.7503, mu=3.000: 2.3926, mu=5.000: 4.0926, mu=10.000: 8.3426
+[pass] AI 0.85, page 29: people just below the AI's knowledge use a human's help: help from AI ends at 0.7326
+
+3. The solutions are equilibria
+  no AI, h = 1/2: no AI; Wp [0.000000, 0.763932], Sp [0.763932, 1.000000]
+[pass] no AI, h = 1/2: wage continuous at the cutoffs: largest jump 1.1e-16
+[pass] no AI, h = 1/2: wage strictly increasing: smallest step 4.07e-04
+[pass] no AI, h = 1/2: wage convex: smallest second difference 5.0e-07
+[pass] no AI, h = 1/2: no firm can make a profit: largest profit -8.6e-14
+[pass] no AI, h = 1/2: solver time asked equals solver time available: gap 0.0e+00
+[pass] no AI, h = 1/2: output equals labor income plus compute income: 0.692338 and 0.692338
+  no AI, h = 0.8125: no AI, independent producers; Wp [0.000000, 0.557458], I [0.557458, 0.673311], Sp [0.673311, 1.000000]
+[pass] no AI, h = 0.8125: wage continuous at the cutoffs: largest jump 0.0e+00
+[pass] no AI, h = 0.8125: wage strictly increasing: smallest step 5.47e-04
+[pass] no AI, h = 0.8125: wage convex: smallest second difference -1.1e-16
+[pass] no AI, h = 0.8125: no firm can make a profit: largest profit 0.0e+00
+[pass] no AI, h = 0.8125: solver time asked equals solver time available: gap 5.6e-17
+[pass] no AI, h = 0.8125: output equals labor income plus compute income: 0.549424 and 0.549424
+  autonomous 0.425: autonomous AI, R1; Wp [0.000000, 0.425000], I [0.425000, 0.533114], Sp [0.533114, 0.700458], Sa [0.700458, 1.000000]
+[pass] autonomous 0.425: wage continuous at the cutoffs: largest jump 1.1e-16
+[pass] autonomous 0.425: wage strictly increasing: smallest step 2.67e-04
+[pass] autonomous 0.425: wage convex: smallest second difference -1.1e-15
+[pass] autonomous 0.425: no firm can make a profit: largest profit 0.0e+00
+[pass] autonomous 0.425: solver time asked equals solver time available: gap 0.0e+00
+[pass] autonomous 0.425: output equals labor income plus compute income: 2.035165 and 2.035165
+[pass] autonomous 0.425: compute used is below the supply: left 1.9581
+  autonomous 0.85: autonomous AI, R2; Wa [0.000000, 0.345025], Wp [0.345025, 0.850000], Sp [0.850000, 0.951623], Sa [0.951623, 1.000000]
+[pass] autonomous 0.85: wage continuous at the cutoffs: largest jump 1.1e-16
+[pass] autonomous 0.85: wage strictly increasing: smallest step 4.25e-04
+[pass] autonomous 0.85: wage convex: smallest second difference -1.6e-15
+[pass] autonomous 0.85: no firm can make a profit: largest profit 1.1e-16
+[pass] autonomous 0.85: solver time asked equals solver time available: gap 8.3e-17
+[pass] autonomous 0.85: output equals labor income plus compute income: 3.263336 and 3.263336
+[pass] autonomous 0.85: compute used is below the supply: left 2.2122
+  non-autonomous 0.425: non-autonomous AI, Type 1a; Wa [0.000000, 0.100765], Wp [0.100765, 0.807142], Sp [0.807142, 1.000000]
+[pass] non-autonomous 0.425: wage continuous at the cutoffs: largest jump 5.6e-17
+[pass] non-autonomous 0.425: wage weakly increasing: smallest step 0.00e+00
+[pass] non-autonomous 0.425: wage convex: smallest second difference 0.0e+00
+[pass] non-autonomous 0.425: no firm can make a profit: largest profit 0.0e+00
+[pass] non-autonomous 0.425: solver time asked equals solver time available: gap 2.8e-17
+[pass] non-autonomous 0.425: output equals labor income plus compute income: 0.695774 and 0.695774
+[pass] non-autonomous 0.425: compute used is below the supply: left 2.9522
+  non-autonomous 0.85: non-autonomous AI, Type 1a; Wa [0.000000, 0.732637], Wp [0.732637, 0.982208], Sp [0.982208, 1.000000]
+[pass] non-autonomous 0.85: wage continuous at the cutoffs: largest jump 1.1e-16
+[pass] non-autonomous 0.85: wage weakly increasing: smallest step 0.00e+00
+[pass] non-autonomous 0.85: wage convex: smallest second difference 0.0e+00
+[pass] non-autonomous 0.85: no firm can make a profit: largest profit 0.0e+00
+[pass] non-autonomous 0.85: solver time asked equals solver time available: gap 0.0e+00
+[pass] non-autonomous 0.85: output equals labor income plus compute income: 0.870740 and 0.870740
+[pass] non-autonomous 0.85: compute used is below the supply: left 2.7679
+[pass] h = 0.8125: independent producers earn their knowledge
+[pass] autonomous 0.425: wage at the AI's knowledge equals that knowledge
+[pass] autonomous 0.85: wage at the AI's knowledge equals that knowledge
+
+4. The root searches
+[pass] autonomous 0.425, z1: one root, same from three starts: 0.533114; sign changes 1; starts give 0.533114, 0.533114, 0.533114
+[pass] autonomous 0.85, z2: one root, same from three starts: 0.345025; sign changes 1; starts give 0.345025, 0.345025, 0.345025
+[pass] non-autonomous 0.425, lower cutoff: one root, same from three starts: 0.100765; sign changes 1; starts give 0.100765, 0.100765, 0.100765
+[pass] non-autonomous 0.85, lower cutoff: one root, same from three starts: 0.732637; sign changes 1; starts give 0.732637, 0.732637, 0.732637
+
+5. Against the closed forms printed in the Online Appendix
+[pass] Lemma 3.1, h = 1/2: largest gap 1.1e-15
+[pass] Lemma 3.1, h = 0.8125: largest gap 8.9e-16
+[pass] Lemma 4.1, AI 0.425: largest gap 5.6e-16
+[pass] Lemma 4.1, AI 0.85, with the paper's wage for those helped by AI: largest gap 4.4e-16
+       As printed in Lemma 4.1, the wage at 0 with AI 0.85 would be 0.48875, against 0.425 on the axis of Figure 4(b).
+
+6. Other statements of the paper
+[pass] Proposition 3, basic AI: fewer workers, more solvers: workers end at 0.425, solvers start at 0.533, no AI 0.7639
+[pass] Proposition 3, advanced AI: more workers, fewer solvers: both 0.850
+[pass] Proposition 4, basic AI: workers who stay workers get a less knowledgeable solver
+[pass] Proposition 4, advanced AI: better solver below e(z_AI), worse above: e(z_AI) = 0.1902
+[pass] Proposition 4, basic AI: solver teams larger if e(z) < z_AI, smaller if above
+[pass] Proposition 4, advanced AI: solver teams larger
+[pass] page 25, AI 0.425: the person at the AI's knowledge loses: 0.4250 against 0.5751
+[pass] page 25, AI 0.425: winners at the top
+[pass] page 25, AI 0.85: the person at the AI's knowledge loses: 0.8500 against 1.0040
+[pass] page 25, AI 0.85: winners at the top
+[pass] page 25, AI 0.425: no winners at the bottom
+[pass] page 25, AI 0.85: winners at the bottom: up to knowledge 0.633
+[pass] Proposition 5: the threshold is inside the no-AI worker set and above 0.425: 0.714087 (R2; our number, not printed in the paper)
+
+RESULT
+Printed values: 11 of 11 round to print.
+Proposition 6, items 1 to 4, both panels: all hold.
+Match rule: met. Checks failed: 0 of 96.

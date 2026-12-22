@@ -1,0 +1,6 @@
+Figure 3: 4 curves compared, largest gap 0.00089
+Figure 4: 7 curves compared, largest gap 0.00130
+Figure 5: 11 curves compared, largest gap 0.00130
+Figure 7: 10 curves compared, largest gap 0.00099
+Figure 9: 17 curves compared, largest gap 0.00461
+Curves compared: 49; points where a drawn formula was not defined: 0.

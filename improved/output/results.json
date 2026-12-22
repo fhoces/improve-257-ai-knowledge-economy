@@ -1,0 +1,205 @@
+{
+ "targets": {
+  "T1": {
+   "what": "no AI, h = 1/2, wage at 1",
+   "printed": "1.58",
+   "ours": 1.5777087639996634,
+   "match": true
+  },
+  "T2": {
+   "what": "no AI, h = 1/2, wage at 0",
+   "printed": "0.36",
+   "ours": 0.35704365175048375,
+   "match": true
+  },
+  "T3": {
+   "what": "no AI, h = 0.8125, wage at 1",
+   "printed": "1.23",
+   "ours": 1.2307692307692308,
+   "match": true
+  },
+  "T4": {
+   "what": "no AI, h = 0.8125, wage at 0",
+   "printed": "0.13",
+   "ours": 0.1262459024140442,
+   "match": true
+  },
+  "T5": {
+   "what": "h0",
+   "printed": "0.75",
+   "ours": 0.750000000000001,
+   "match": true
+  },
+  "T6": {
+   "what": "autonomous, AI 0.425, wage at 1",
+   "printed": "2",
+   "ours": 2.0,
+   "match": true
+  },
+  "T7": {
+   "what": "autonomous, AI 0.425, wage at 0",
+   "printed": "0.267",
+   "ours": 0.26655701754385963,
+   "match": true
+  },
+  "T8": {
+   "what": "autonomous, AI 0.85, wage at 1",
+   "printed": "2",
+   "ours": 2.0,
+   "match": true
+  },
+  "T9": {
+   "what": "autonomous, AI 0.85, wage at 0",
+   "printed": "0.425",
+   "ours": 0.425,
+   "match": true
+  },
+  "T10a": {
+   "what": "non-autonomous, AI 0.425, wage at 0 (label z_AI)",
+   "printed": "0.425",
+   "ours": 0.425,
+   "match": true
+  },
+  "T10b": {
+   "what": "non-autonomous, AI 0.85, wage at 0 (label z_AI)",
+   "printed": "0.85",
+   "ours": 0.85,
+   "match": true
+  }
+ },
+ "accounts": {
+  "no AI": {
+   "labor income": 0.6923381087510165,
+   "output": 0.6923381087510165
+  },
+  "0.425": {
+   "output autonomous (mu=3)": 2.0351653817160087,
+   "output non-autonomous": 0.6957735132002151,
+   "labor income autonomous": 0.760165381716009,
+   "labor income non-autonomous": 0.6957735132002152,
+   "idle compute non-autonomous (mu=3)": 2.9521561021353047
+  },
+  "0.85": {
+   "output autonomous (mu=3)": 3.2633364479940195,
+   "output non-autonomous": 0.87074040259061,
+   "labor income autonomous": 0.7133364479940195,
+   "labor income non-autonomous": 0.87074040259061,
+   "idle compute non-autonomous (mu=3)": 2.767870696748718
+  }
+ },
+ "cutoffs": {
+  "no AI h=0.5": [
+   [
+    "Wp",
+    0.0,
+    0.7639320225002103
+   ],
+   [
+    "Sp",
+    0.7639320225002103,
+    1.0
+   ]
+  ],
+  "no AI h=0.8125": [
+   [
+    "Wp",
+    0.0,
+    0.5574577512276616
+   ],
+   [
+    "I",
+    0.5574577512276616,
+    0.6733114795415693
+   ],
+   [
+    "Sp",
+    0.6733114795415693,
+    1.0
+   ]
+  ],
+  "autonomous 0.425": [
+   [
+    "Wp",
+    0.0,
+    0.425
+   ],
+   [
+    "I",
+    0.425,
+    0.5331140350877193
+   ],
+   [
+    "Sp",
+    0.5331140350877193,
+    0.7004577850877193
+   ],
+   [
+    "Sa",
+    0.7004577850877193,
+    1.0
+   ]
+  ],
+  "autonomous 0.85": [
+   [
+    "Wa",
+    0.0,
+    0.3450247530818962
+   ],
+   [
+    "Wp",
+    0.3450247530818962,
+    0.85
+   ],
+   [
+    "Sp",
+    0.85,
+    0.9516231435188577
+   ],
+   [
+    "Sa",
+    0.9516231435188577,
+    1.0
+   ]
+  ],
+  "non-autonomous 0.425": [
+   [
+    "Wa",
+    0.0,
+    0.10076454221309844
+   ],
+   [
+    "Wp",
+    0.10076454221309844,
+    0.80714241033732
+   ],
+   [
+    "Sp",
+    0.80714241033732,
+    1.0
+   ]
+  ],
+  "non-autonomous 0.85": [
+   [
+    "Wa",
+    0.0,
+    0.7326373492896366
+   ],
+   [
+    "Wp",
+    0.7326373492896366,
+    0.9822084381693753
+   ],
+   [
+    "Sp",
+    0.9822084381693753,
+    1.0
+   ]
+  ]
+ },
+ "non-autonomous wage at 1": {
+  "0.425": 1.5563052303699378,
+  "0.85": 1.2385531910402814
+ },
+ "proposition 5 threshold": 0.7140873035009675,
+ "failed": []
+}

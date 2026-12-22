@@ -1,0 +1,5 @@
+[pass] no AI: maximum output 0.69232 against 0.69234; labor income 0.69232; rental rate 0.0000 against 0.0000; wage gap median 0.00055, largest 0.0017 at knowledge 0.983
+[pass] autonomous 0.425: maximum output 2.03516 against 2.03517; labor income 0.76016; rental rate 0.4250 against 0.4250; wage gap median 0.00006, largest 0.0006 at knowledge 0.537
+[pass] non-autonomous 0.425: maximum output 0.69575 against 0.69577; labor income 0.69575; rental rate 0.0000 against 0.0000; wage gap median 0.00023, largest 0.0015 at knowledge 0.993
+[pass] autonomous 0.85: maximum output 3.26332 against 3.26334; labor income 0.71332; rental rate 0.8500 against 0.8500; wage gap median 0.00001, largest 0.0006 at knowledge 0.948
+[pass] non-autonomous 0.85: maximum output 0.87062 against 0.87074; labor income 0.87062; rental rate 0.0000 against 0.0000; wage gap median 0.00000, largest 0.0078 at knowledge 0.998
